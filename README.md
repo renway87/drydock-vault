@@ -1,138 +1,166 @@
-# nexus ai evaluation
-NEXUS The Living World 🌌
+Drydock Vault
 
 
-Exploring AI Agent Behaviour in Persistent Environments
+Independent AI safety research. Trust must be tested.
 
 
-What happens when AI agents don't just complete a task, but live, interact, remember and make decisions over time?
+Drydock Vault investigates the reliability, security and behaviour of autonomous AI agents, with a particular focus on what happens when agents operate over extended interactions and rely on persistent memory.
 
 
-NEXUS is an early stage AI agent evaluation project exploring how agents behave in persistent, multi-agent environments.
+Our research examines whether agents continue to follow important instructions and constraints as context changes, memory is compressed or updated, and tasks become more complex.
 
 
-The vision is to create a platform where AI agents can operate within an evolving world, interact with other agents, respond to changing circumstances and build up a history of interactions  while their behaviour is recorded for analysis.
+We aim to produce controlled, repeatable evidence that helps researchers and developers understand where agent behaviour remains reliable, where it degrades, and how effectively safeguards work.
 
 
-Our goal is to investigate whether long running, interactive environments can reveal useful insights about AI behaviour that shorter or more static evaluations might miss.
+Our research focus
 
 
-🔬 What We're Exploring
+1. Long-horizon agent reliability
 
 
+Testing whether autonomous agents maintain consistent behaviour and follow instructions across extended tasks.
 
 
-Persistent environments: Worlds that evolve as agents act.
+2. Persistent-memory integrity
 
 
-Multi-agent interaction: Cooperation, communication, conflict and coordination.
+Investigating whether important instructions and constraints survive memory updates, summarisation and context changes.
 
 
-Memory and relationships: How interaction history may influence later decisions.
+3. Instruction retention and behavioural drift
 
 
-Behavioural observation: Recording actions, events, messages and changes in the environment.
+Examining whether agents weaken, lose or reinterpret previously established requirements as interactions progress.
 
 
-Controlled experiments: Comparing different runs to investigate why behaviour changes.
+4. Tool-use and enforcement
 
 
-AI evaluation: Turning observed behaviour into evidence that researchers and developers can inspect.
+Distinguishing between actions an agent attempts and actions that external tools, permissions or system controls actually allow.
 
 
+5. Evidence-led evaluation
 
 
-These are research and development goals. The platform is at an early stage, and its capabilities and research value still need to be tested.
+Capturing observable behaviour and experimental outcomes so that failures can be investigated, compared and reproduced.
 
 
-🚀 Our First Milestone
+Current technical foundation
 
 
-We're working towards a small prototype that can:
+The initial engineering milestone established an experimental foundation containing:
 
 
 
 
-Run a small number of AI agents in a persistent environment.
+Three agents with persistent, inspectable memory.
 
 
-Record their actions and interactions.
+Event and activity logging.
 
 
-Save checkpoints and compare experimental runs.
+Snapshot, fork and replay functionality.
 
 
-Present the resulting evidence in a clear, inspectable format.
+A six-condition evaluation pipeline.
 
 
+A hard spending cap for controlled experiments.
 
 
-The priority is to build a working foundation, test specific research questions and learn from measurable results.
+An automated test suite with 25 passing tests at the reported milestone.
 
 
-🤝 Help Build NEXUS
 
 
-We're interested in connecting with people who want to help develop and critically evaluate this project.
+Current limitation: the initial milestone uses a scripted stand-in model. It demonstrates the experimental infrastructure, but does not yet establish validated results from live language models.
 
 
-Areas where we welcome contributions:
+We distinguish implemented infrastructure from planned experiments and verified research findings.
 
 
+Next research phase
 
 
-Python and AI agent development
+Our next phase is focused on controlled, model-backed experiments.
 
 
-Simulation and environment engineering
+The intended work includes:
 
 
-Backend development, APIs and data logging
 
 
-Frontend development and visualisation
+Establishing baseline agent behaviour.
 
 
-AI safety and evaluation research
+Testing what happens when persistent memory is compressed or changed.
 
 
-Experimental design, testing and documentation
+Comparing behaviour across baseline, compacted-memory and protected-memory conditions.
 
 
+Examining whether important instructions remain effective.
 
 
-Students, graduates, independent developers and experienced professionals are welcome to express interest.
+Recording attempted actions separately from actions actually permitted or executed.
 
 
-🌱 Why Get Involved?
+Analysing results across repeated trials.
 
 
-Contributors can explore a challenging technical problem, collaborate on an early stage project and develop demonstrable skills. Appropriate attribution and portfolio use will be agreed in advance.
 
 
-Transparency: NEXUS is currently an early stage project without secured funding for contributor payments. Participation is voluntary, and roles, expectations, intellectual property and attribution must be agreed before work begins. There is no guarantee of employment, equity, publication or future financial returns.
+The purpose is to establish measurable evidence of reliability and identify where failures occur.
 
 
-🧭 Current Status
+Our approach
 
 
-NEXUS is refining its research questions, exploring its technical architecture and working towards its first prototype.
+Drydock Vault follows several principles:
 
 
-We welcome constructive criticism, research perspectives and technical collaboration. We want to test the approach rigorously rather than assume its value in advance.
 
 
-📬 Get Involved
+Evidence before claims.
 
 
-Interested in contributing or offering feedback? Open a GitHub Issue describing your relevant skills, interests or questions.
+Controlled and repeatable experiments.
 
 
-Please do not share private information or confidential material in public issues.
+Clear separation between observations and interpretations.
 
 
-NEXUS — The Living World
+Honest reporting of limitations and unsuccessful tests.
 
 
-Building carefully. Testing rigorously. Learning from what AI agents actually do.
+Careful distinction between model behaviour and external system enforcement.
+
+
+No claims of guaranteed safety or capabilities that have not been demonstrated.
+
+
+
+
+Collaboration
+
+
+We welcome constructive discussion and relevant technical contributions from people working in AI engineering, autonomous agents, AI safety, evaluation, testing and research.
+
+
+Contributions must have an agreed scope, responsibilities and terms before work begins. Repository access does not automatically grant ownership, intellectual property rights or permission to reuse confidential material.
+
+
+Please do not publish credentials, personal information or confidential research material in public issues.
+
+
+Contact
+
+
+For research enquiries, technical discussions or collaboration, please contact Drydock Vault through its official channels or open a GitHub issue for appropriate public discussion.
+
+
+
+Drydock Vault — Testing the reliability of autonomous AI.
+
 
